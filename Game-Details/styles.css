@@ -1,0 +1,349 @@
+/*  PART - 01 (NAVBAR & LOGO)
+THIS PART REPRESENTS THE TOP OF THE WEBSITE 
+SO, I'VE MADE A NAVBAR THAT STAYS ON THE TOP OF THE WEBSITE 
+EVEN IF THE USER SCROLLS DOWN AS WELL AS THE WEBSITE LOGO. 
+*/
+
+/* Here is setting margin, padding, box sizing and font for all componentes in the website */
+* { 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    color: #fff;
+}
+/* Here is the style for the body tag */
+body {
+    background: #000;
+    min-height: 200vh;
+}
+/* Here is the style for the header tag and their configurations */
+header {
+    position: fixed;
+    background-color: #0000009f;
+    top: 0;
+    left: 0;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: 0.6s;
+    padding: 40px 100px;
+    z-index: 100000;
+}
+/* Here is the style for the navbar/logo transition */
+header.sticky {
+    padding: 5px 100px;
+    background: whitesmoke;
+}
+/* Here is the style for the logo */
+header .logo {
+    position: relative;
+    font-weight: 700;
+    color: #fff;
+    text-decoration: none;
+    font-size: 2em;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    transition: 0.6s;
+}
+/* Here is the style for the ul tag that is inside the header tag */
+header ul {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+/* Here is the style for the li tag/navbar */
+header ul li {
+    position: relative;
+    list-style: none;
+}
+/* Here is the style for the names that are displayed in the navbar */
+header ul li a {
+    position: relative;
+    margin: 0 15px;
+    text-decoration: none;
+    color: #fff;
+    letter-spacing: 2px;
+    font-weight: 500px;
+    transition: 0.6s;
+}
+/* Here is what heppens when the user hovers 
+through the names in the navbar
+*/
+header ul li a:hover {
+    color: #ff9100; 
+    transition: 0.4s ease-in;
+}
+/* Here is the banner that goes in the background */
+.banner {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    background: url(img/Background.jpeg);
+    background-size: cover;
+}
+/* Here is the style for the scroll down message */
+.scrolldown-message {
+    position: absolute;
+    font-size: 60px;
+    top: 70%;
+    left: 17.5%;
+    transform: translate(-50%, -50%);
+    border-radius: 20px;
+    opacity: 1;
+    transition: opacity 0.5s ease-in-out;
+}
+.banner div {
+    text-align: center;
+}
+.scrolldown-message-hidden {
+    opacity: 0;
+}
+/* Here is the animation fot the scroll down message */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.03);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+.pulse-animation {
+    animation: pulse 3s infinite;
+}
+/* Here is the animation when the user hover on the message */
+.banner .message-container:hover h3,
+.banner .message-container:hover ion-icon {
+    color: #ff9100; 
+    transition: color 0.7s ease-in-out;
+}
+/* Here is the colour transition when the user scrolls down */
+header.sticky .logo,
+header.sticky ul li a {
+    color: #000;
+}
+/* Here is the style for the transitioned navbar */
+header.sticky ul li a:hover {
+    color: #ffffff;
+    transition: 0.4s ease-in;
+    background-color: #212121;
+    border-radius: 5px;
+    padding: 5px 10px;
+}
+/* Here is the style for the storyline of the game in the website */
+#Storyline-title .title h2 {
+    font-size: 50px;
+    letter-spacing: 18px;
+    margin-top: 5%;
+    text-align: center;
+    color: #ff9100;
+}
+.Storyline {
+    display: flex;
+}
+.text {
+    margin-top: 3%;
+    margin-right: 5%;
+    margin-left: 5%;
+    margin-bottom: 12%;
+}
+.GameDetails article p {
+    padding: 10px 1px 20px;
+    font-size: 20px;
+    color:rgb(213, 213, 213);
+}
+/* Here is the style for the Characters of the game in the website */
+#Characters-title .title01 h2 {
+    font-size: 50px;
+    letter-spacing: 18px;
+    text-align: center;
+    color: #ff9100;
+}
+#Characters-title .title01 h3 {
+    font-size: 25px;
+    letter-spacing: 12px;
+    margin-top: 2%;
+    text-align: center;
+    color: #ff9100;
+}
+.Coelho {
+    display: flex;
+}
+.text02 {
+    margin-top: 5%;
+    margin-right: 8%;
+    margin-bottom: 12%;
+}
+.GameDetails article p {
+    padding: 10px 1px 20px;
+    font-size: 20px;
+    color:rgb(213, 213, 213);
+}
+/* Here is the style for the image slider in characters part */
+.img-container{
+    padding: 2rem;
+    height: 40rem;
+    width: 50rem;
+    margin-left: 30px;
+    margin-top: 40px;
+}
+.slider-wrapper{
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+    overflow: hidden;
+    height: 100%;
+    border-radius: 0.5rem;
+}
+.slider {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    position: relative;
+    height: 100%;
+}
+/* Here is the style for the Characters of the game in the website */
+/* This is for the villain part */
+.Bruno {
+    display: flex;
+}
+.text03 {
+    margin-bottom: 12%;
+    margin-left: 50px;
+    margin-top: -5%;
+}
+/* Here is the style for the image slider in characters part */
+.img-container02 {
+    padding: 2rem;
+    height: 40rem;
+    width: 50rem;
+    margin-right: 30px;
+    margin-top: -7%;
+}
+.slider-wrapper02 {
+    position: relative;
+    max-width: 48rem;
+    margin: 0 auto;
+    overflow: hidden;
+    height: 100%;
+    border-radius: 0.5rem;
+}
+.slider02  {
+    display: flex;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    position: relative;
+    height: 100%;
+}
+/* Here is the style for the gameplay mechanics of the game in the website */
+#Gameplay-Mechanics-title .title02 h2 {
+    font-size: 50px;
+    letter-spacing: 18px;
+    text-align: center;
+    color: #ff9100;
+}
+.Gameplay-Mechanics {
+    display: flex;
+}
+.text04 {
+    margin-top: 3%;
+    margin-right: 10%;
+    margin-left: 10%;
+}
+.description-title {
+    margin-top: 70px;
+    font-size: 50px;
+    letter-spacing: 4px;
+    margin-left: 30px;
+}
+.GameDetails article .description-title {
+    color: #ff9100; 
+}
+.GameDetails article p {
+    padding: 10px 1px 20px;
+    font-size: 20px;
+    color:rgb(213, 213, 213);
+}
+/* Here is style for the footer of the website */
+.footer {
+    position: relative;
+    margin-top: 80px;
+    background-color: #121212;
+    width: 100%;
+    padding: 50px 10%;
+    display: flex;
+    font-size: 18.5px;
+}
+/* Here is to make everything in the footer aligned in the center */
+.footer div {
+    text-align: center;
+}
+/* Here is to add some space */
+.column-02 {
+    flex-grow: 2;
+}
+/* Here is the style for the h3 lines in the footer */
+.footer div h3 {
+    font-weight: 300;
+    font-size: 30px;
+    margin-bottom: 30px;
+    letter-spacing: 1px;
+}
+/* Here is the style for the links in the first column */
+.column-01 a {
+    display: block;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+.column-01 a:hover {
+    color: #ff9100; 
+    transition: 0.4s ease-in;
+    text-decoration: underline;
+}
+/* Here is the style for the email box in the footer */
+form input {
+    width: 400px;
+    color: #212121;
+    height: 45px;
+    border-radius: 4px;
+    text-align: center;
+    margin-top: 20px;
+    margin-bottom: 40px;
+    outline: none;
+    border: none;
+}
+/* Here is the style for the button */
+form button {
+    background: transparent;
+    border: 2px solid rgb(213, 213, 213);
+    border-radius: 30px;
+    padding: 10px 30px;
+    font-size: 15px;
+    cursor: pointer;
+}
+form button:hover {
+    color: #ff9100; 
+    border: 2px solid #ff9100; 
+    transition: 0.4s ease-in;
+}
+/* Here is the distance from the icons to the message on top */
+.socials-icons {
+    margin-top: 30px;
+}
+/* Here is the style for the icons */
+.socials-icons ion-icon {
+    font-size: 25px;
+    margin: 10px;
+    cursor: pointer;
+}
+.socials-icons ion-icon:hover {
+    color: #ff9100; 
+    transition: 0.4s ease-in;
+}
